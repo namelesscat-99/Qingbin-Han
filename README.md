@@ -2,7 +2,7 @@
 
 I am a Ph.D. candidate in Software Engineering at **Jiangnan University**, China. My research focuses on **Machine Learning**, **Natural Language Processing (NLP)**, **Data Mining**, **Large Language Models (LLMs)**, **Agentic Information Retrieval**, and **Multimodal Reasoning-Intensive Retrieval**.
 
-## Academic Identity (for Verification)
+## Academic Identity 
 
 - **Full Name:** Qingbin Han
 - **Affiliation:** Jiangnan University (Wuxi, Jiangsu, China) — Ph.D. Candidate in Software Engineering
@@ -34,4 +34,4 @@ I am a Ph.D. candidate in Software Engineering at **Jiangnan University**, China
 
 ## Links
 
-- **OpenReview:** `https://openreview.net/profile?id=~Qingbin_Han1` *(Update with your exact profile ID after activation)*
+- **OpenReview:** ` ` 
