@@ -6,7 +6,7 @@ I am a Ph.D. candidate in Software Engineering at **Jiangnan University**, China
 
 - **Full Name:** Qingbin Han
 - **Affiliation:** Jiangnan University (Wuxi, Jiangsu, China) — Ph.D. Candidate in Software Engineering
-- **Email:** acade_hqb@163.com
+- **Email:** acade_hqb@163.com;qbhan@stu.jiangnan.edu.cn
 - **Research Interests:** Machine Learning, Natural Language Processing, Data Mining, Large Language Models, Information Retrieval, Agent Systems
 
 ## Education
